@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All site copy and data live in `src/content/*.ts`; components and routes only render it. Why: content must stay editable without touching layout code.
+- Sections of the home page are components in `src/components/sections/`; shared building blocks in `src/components/site/`. Why: reusable, predictable structure.
